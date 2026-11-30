@@ -1,0 +1,9 @@
+Lab_AI_Cloud_harazduyk/
+├── .gitignore
+├── README.md
+├── notebooks/
+│   └── lab_analysis.ipynb
+├── data/
+│   └── mobile_users.csv
+└── docs/
+    └── chart.png
